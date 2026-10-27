@@ -4,6 +4,7 @@ I'm John
 Founder & CEO Relativon
 
 - 🎵 I like Music
+- 📘 I like reading papers on arxiv https://arxiv.org/
 - 🔭 I’m currently working on AI Research
 - 🌱 I’m currently learning AI,Physics,Math
 - 👯 I’m looking to collaborate on AI Project
