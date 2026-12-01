@@ -10,6 +10,7 @@ Founder & CEO Relativon
 - 👯 I’m looking to collaborate on AI Project
 - 🤔 I’m looking for help with Various Bugs of ASI Code
 - 💬 Ask me about AI,Physics,Math
+- 📖 If you are interested in my papers, you can find them here https://alonemath.github.io/
 - 📫 How to reach me: nuliyue@outlook.com
 - 😄 Pronouns: Hi there 👋
 - ⚡ Fun fact: I like fun fact is 1+1=?
